@@ -1,0 +1,5 @@
+# ROM・セーブデータ・ステートは置かない
+*.sfc
+*.smc
+*.SaveRAM
+*.State
